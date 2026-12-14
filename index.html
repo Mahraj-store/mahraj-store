@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<title>MAHRAJ | O poder está nos detalhes</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#111;color:#f5f1e9;font-family:Arial,sans-serif}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929}
+.logo{font-family:Georgia,serif;font-size:30px;letter-spacing:5px;color:#d5b36b}
+nav a{color:#eee;text-decoration:none;margin-left:20px;font-size:13px}
+.hero{padding:75px 8%;background:linear-gradient(110deg,#111 35%,#292319);min-height:360px;display:flex;flex-direction:column;justify-content:center}
+.hero small{color:#d5b36b;letter-spacing:4px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(38px,8vw,65px);margin:18px 0}
+.hero p{color:#bbb;line-height:1.7;max-width:440px}
+.btn{display:inline-block;margin-top:25px;padding:14px 25px;background:#d5b36b;color:#111;text-decoration:none;font-weight:bold;border:0;cursor:pointer;width:max-content}
+section{padding:55px 7%}
+h2{font-family:Georgia,serif;font-size:29px;margin-bottom:12px}
+.sub{color:#aaa;margin-bottom:30px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:16px}
+.product{background:#1c1c1c;border:1px solid #333;padding:14px}
+.product .visual{height:130px;background:linear-gradient(145deg,#29251e,#111);display:grid;place-items:center;font-size:42px;color:#d5b36b}
+.product h3{font-size:15px;margin:15px 0 8px}
+.product p{font-size:12px;color:#aaa}
+.price{color:#d5b36b;font-weight:bold;margin-top:12px}
+.product button{width:100%;padding:11px;margin-top:13px;background:transparent;border:1px solid #d5b36b;color:#d5b36b;cursor:pointer}
+.product button:hover{background:#d5b36b;color:#111}
+.about{background:#1b1b1b;text-align:center}
+.about p{color:#bbb;line-height:1.8;max-width:600px;margin:15px auto}
+footer{padding:30px 7%;text-align:center;border-top:1px solid #333;color:#999;font-size:12px}
+#cart{color:#d5b36b;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">MAHRAJ</div>
+  <nav>
+    <a href="#colecao">Coleção</a>
+    <a href="#sobre">Nossa marca</a>
+    <span id="cart">Sacola: 0</span>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <small>ESTILO • PRESENÇA • IDENTIDADE</small>
+    <h1>O poder está<br>nos detalhes.</h1>
+    <p>Produtos selecionados para quem tem personalidade, valoriza o estilo e não precisa chamar atenção para ser notado.</p>
+    <a class="btn" href="#colecao">EXPLORAR COLEÇÃO</a>
+  </div>
+
+  <section id="colecao">
+    <h2>Seleção Mahraj</h2>
+    <p class="sub">Uma primeira amostra do que vem por aí.</p>
+    <div class="products">
+      <article class="product">
+        <div class="visual">✦</div>
+        <h3>Essentials</h3>
+        <p>Acessórios masculinos</p>
+        <div class="price">Em breve</div>
+        <button onclick="add()">Conhecer coleção</button>
+      </article>
+      <article class="product">
+        <div class="visual">◈</div>
+        <h3>Select</h3>
+        <p>Produtos selecionados</p>
+        <div class="price">Em breve</div>
+        <button onclick="add()">Conhecer coleção</button>
+      </article>
+      <article class="product">
+        <div class="visual">◇</div>
+        <h3>Presentes</h3>
+        <p>Detalhes que marcam</p>
+        <div class="price">Em breve</div>
+        <button onclick="add()">Conhecer coleção</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="sobre">
+    <h2>Mais que produtos.</h2>
+    <p>A Mahraj nasce com uma ideia: selecionar produtos que tenham identidade, qualidade e propósito. Cada detalhe importa.</p>
+    <p style="color:#d5b36b">MAHRAJ — O poder está nos detalhes.</p>
+  </section>
+</main>
+
+<footer>
+  MAHRAJ © 2026 — Todos os direitos reservados.<br><br>
+  Nossa loja está em fase de construção.
+</footer>
+
+<script>
+let count=0;
+function add(){
+ count++;
+ document.getElementById('cart').textContent='Interesse: '+count;
+}
+</script>
+</body>
+</html>

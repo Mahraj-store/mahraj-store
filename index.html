@@ -6,36 +6,11 @@
 <meta name="theme-color" content="#111111">
 <title>MAHRAJ | O poder está nos detalhes</title>
 <style>
-/* MAHRAJ CARBON POP-UP */
-.carbon-card{
-  background:linear-gradient(145deg,#252525,#101010);
-  border:1px solid #b99a58;
-  padding:25px;
-  margin-top:25px;
-  text-align:center;
-}
-.carbon-visual{
-  min-height:190px;
-  display:grid;
-  place-items:center;
-  background:
-    repeating-linear-gradient(45deg,#171717 0 5px,#242424 5px 10px);
-  border:1px solid #444;
-  color:#d5b36b;
-  font-family:Georgia,serif;
-  font-size:25px;
-  letter-spacing:3px;
-}
-.carbon-card p{
-  color:#bbb;
-  line-height:1.7;
-  margin-top:12px;
-}
-.launch{
-  color:#d5b36b;
-  letter-spacing:2px;
-  font-weight:700;
-}
+/* SELEÇÃO MAHRAJ */
+.categoria-card{display:block;text-decoration:none;transition:border-color .2s;}
+.categoria-card:hover{border-color:#d5b36b;}
+.categoria-preco{color:#d5b36b;font-weight:700;margin-top:16px;}
+.categoria-link{color:#f4ead2;font-size:13px;letter-spacing:2px;margin-top:10px;}
 
 /* COLEÇÃO MAHRAJ */
 .colecao-sub{text-align:center;color:#d8c493;letter-spacing:1px;line-height:1.7;max-width:720px;margin:0 auto 36px;}
@@ -68,14 +43,8 @@ h2{font-family:Georgia,serif;font-size:42px;text-align:center;color:#d5b36b;marg
 .card{background:#151515;border:1px solid #332914;padding:32px;min-height:230px}
 .card h3{color:#d5b36b;margin-bottom:14px;font-family:Georgia,serif;font-size:25px}
 .card p{color:#ccc;line-height:1.7}
-.product{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.product-box{min-height:520px;background:linear-gradient(145deg,#262626,#111);border:1px solid #4a3a1d;display:grid;place-items:center;text-align:center;padding:35px}
-.shirt{font-family:Georgia,serif;font-size:42px;letter-spacing:5px;color:#d5b36b}
-.product h3{font-family:Georgia,serif;font-size:38px;margin-bottom:18px}
-.product p{color:#ccc;line-height:1.8;margin-bottom:20px}
-.price{font-size:34px;color:#d5b36b;font-weight:700;margin:22px 0}
 footer{text-align:center;padding:45px 20px;border-top:1px solid #332914;color:#aaa}
-@media(max-width:760px){.links{display:none}.product{grid-template-columns:1fr}.product-box{min-height:380px}}
+@media(max-width:760px){.links{display:none}}
 </style>
 </head>
 <body>
@@ -97,12 +66,29 @@ footer{text-align:center;padding:45px 20px;border-top:1px solid #332914;color:#a
 <a class="btn" href="#colecao">CONHECER A COLEÇÃO</a>
 </div>
 </section>
-<section class="carbon">
-  <div class="carbon-card">
-    <div class="carbon-visual">MAHRAJ CARBON</div>
-    <p class="launch">EM BREVE</p>
-    <p>Presença não se anuncia. Se percebe.</p>
-  </div>
+<section id="selecao">
+<h2>Seleção Mahraj</h2>
+<p class="sub">Três formas de vestir presença. Escolha a sua e veja os modelos da coleção.</p>
+<div class="grid">
+<a class="card categoria-card" href="#colecao">
+<h3>Essentials</h3>
+<p>Camisetas e short do dia a dia: Sempre no Silêncio, Disciplina, Dry Fit Treino e Short Disciplina.</p>
+<p class="categoria-preco">A partir de R$ 59,90</p>
+<p class="categoria-link">VER NA COLEÇÃO →</p>
+</a>
+<a class="card categoria-card" href="#colecao">
+<h3>Select</h3>
+<p>Polo e moletons premium: Polo Presença, Moletom Presença e Moletom Leão.</p>
+<p class="categoria-preco">A partir de R$ 89,90</p>
+<p class="categoria-link">VER NA COLEÇÃO →</p>
+</a>
+<a class="card categoria-card" href="#colecao">
+<h3>Presentes</h3>
+<p>Modelos de impacto para presentear, como a Camiseta Leão do Legado e o Moletom Leão.</p>
+<p class="categoria-preco">A partir de R$ 69,90</p>
+<p class="categoria-link">VER NA COLEÇÃO →</p>
+</a>
+</div>
 </section>
 <section id="colecao">
 <h2>Coleção MAHRAJ</h2>

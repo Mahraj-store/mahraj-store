@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -34,122 +33,99 @@
 }
 .launch{
   color:#d5b36b;
-  letter-spacing:3px;
-  font-size:11px;
-  margin-top:18px;
+  letter-spacing:2px;
+  font-weight:700;
 }
 
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#111;color:#f5f1e9;font-family:Arial,sans-serif}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929}
-.logo{font-family:Georgia,serif;font-size:30px;letter-spacing:5px;color:#d5b36b}
-nav a{color:#eee;text-decoration:none;margin-left:20px;font-size:13px}
-.hero{padding:75px 8%;background:linear-gradient(110deg,#111 35%,#292319);min-height:360px;display:flex;flex-direction:column;justify-content:center}
-.hero small{color:#d5b36b;letter-spacing:4px}
-.hero h1{font-family:Georgia,serif;font-size:clamp(38px,8vw,65px);margin:18px 0}
-.hero p{color:#bbb;line-height:1.7;max-width:440px}
-.btn{display:inline-block;margin-top:25px;padding:14px 25px;background:#d5b36b;color:#111;text-decoration:none;font-weight:bold;border:0;cursor:pointer;width:max-content}
-section{padding:55px 7%}
-h2{font-family:Georgia,serif;font-size:29px;margin-bottom:12px}
-.sub{color:#aaa;margin-bottom:30px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:16px}
-.product{background:#1c1c1c;border:1px solid #333;padding:14px}
-.product .visual{height:130px;background:linear-gradient(145deg,#29251e,#111);display:grid;place-items:center;font-size:42px;color:#d5b36b}
-.product h3{font-size:15px;margin:15px 0 8px}
-.product p{font-size:12px;color:#aaa}
-.price{color:#d5b36b;font-weight:bold;margin-top:12px}
-.product button{width:100%;padding:11px;margin-top:13px;background:transparent;border:1px solid #d5b36b;color:#d5b36b;cursor:pointer}
-.product button:hover{background:#d5b36b;color:#111}
-.about{background:#1b1b1b;text-align:center}
-.about p{color:#bbb;line-height:1.8;max-width:600px;margin:15px auto}
-footer{padding:30px 7%;text-align:center;border-top:1px solid #333;color:#999;font-size:12px}
-#cart{color:#d5b36b;font-size:13px}
+/* COLEÇÃO MAHRAJ */
+.colecao-sub{text-align:center;color:#d8c493;letter-spacing:1px;line-height:1.7;max-width:720px;margin:0 auto 36px;}
+.colecao-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;max-width:1200px;margin:0 auto;text-align:left;}
+.modelo-card{background:linear-gradient(160deg,#181818,#0d0d0d);border:1px solid #3a2f1a;display:flex;flex-direction:column;overflow:hidden;}
+.modelo-card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#1a1a1a;}
+.modelo-info{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.modelo-info h3{font-family:Georgia,serif;font-size:21px;letter-spacing:1px;color:#f4ead2;}
+.modelo-desc{color:#b8b0a0;font-size:14px;letter-spacing:1px;}
+.modelo-preco{color:#d5b36b;font-size:24px;font-weight:700;margin-top:auto;padding-top:8px;}
+.modelo-btn{display:block;text-align:center;background:#d5b36b;color:#111;text-decoration:none;font-weight:700;letter-spacing:1px;font-size:13px;padding:14px 10px;margin-top:10px;}
+.modelo-btn:hover{background:#e8c87e;}
+.colecao-nota{text-align:center;color:#8a8272;font-size:13px;letter-spacing:2px;text-transform:uppercase;margin-top:34px;}
+@media(max-width:560px){.colecao-grid{grid-template-columns:1fr 1fr;gap:14px;}.modelo-info{padding:14px;}.modelo-info h3{font-size:16px;}.modelo-desc{font-size:12px;}.modelo-preco{font-size:19px;}.modelo-btn{font-size:11px;padding:12px 6px;}}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0b0b0b;color:#f4ead2;font-family:Arial,sans-serif}
+header{position:fixed;top:0;width:100%;background:rgba(10,10,10,.94);border-bottom:1px solid #3a2f1a;z-index:10}
+nav{max-width:1200px;margin:auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:Georgia,serif;font-size:28px;letter-spacing:6px;color:#d5b36b}
+.links a{color:#eee;text-decoration:none;margin-left:24px;font-size:14px;letter-spacing:1px}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:120px 24px 70px;background:radial-gradient(circle at center,#2b2110,#090909 65%)}
+.hero h1{font-family:Georgia,serif;font-size:clamp(52px,10vw,110px);letter-spacing:12px;color:#d5b36b}
+.hero p{font-size:clamp(17px,3vw,24px);letter-spacing:3px;margin:22px 0 34px;color:#eee}
+.btn{display:inline-block;background:#d5b36b;color:#111;padding:16px 28px;text-decoration:none;font-weight:700;letter-spacing:1px}
+section{padding:85px 24px;max-width:1200px;margin:auto}
+h2{font-family:Georgia,serif;font-size:42px;text-align:center;color:#d5b36b;margin-bottom:18px;letter-spacing:3px}
+.sub{text-align:center;color:#ccc;margin-bottom:42px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:#151515;border:1px solid #332914;padding:32px;min-height:230px}
+.card h3{color:#d5b36b;margin-bottom:14px;font-family:Georgia,serif;font-size:25px}
+.card p{color:#ccc;line-height:1.7}
+.product{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.product-box{min-height:520px;background:linear-gradient(145deg,#262626,#111);border:1px solid #4a3a1d;display:grid;place-items:center;text-align:center;padding:35px}
+.shirt{font-family:Georgia,serif;font-size:42px;letter-spacing:5px;color:#d5b36b}
+.product h3{font-family:Georgia,serif;font-size:38px;margin-bottom:18px}
+.product p{color:#ccc;line-height:1.8;margin-bottom:20px}
+.price{font-size:34px;color:#d5b36b;font-weight:700;margin:22px 0}
+footer{text-align:center;padding:45px 20px;border-top:1px solid #332914;color:#aaa}
+@media(max-width:760px){.links{display:none}.product{grid-template-columns:1fr}.product-box{min-height:380px}}
 </style>
 </head>
 <body>
 <header>
-  <div class="logo">MAHRAJ</div>
-  <nav>
-    <a href="#colecao">Coleção</a>
-    <a href="#sobre">Nossa marca</a>
-    <span id="cart">Sacola: 0</span>
-  </nav>
+<nav>
+<div class="logo">MAHRAJ</div>
+<div class="links">
+<a href="#colecao">Coleção</a>
+<a href="#sobre">Sobre</a>
+<a href="https://wa.me/17981628835">WhatsApp</a>
+</div>
+</nav>
 </header>
-
 <main>
-  <div class="hero">
-    <small>ESTILO • PRESENÇA • IDENTIDADE</small>
-    <h1>O poder está<br>nos detalhes.</h1>
-    <p>Produtos selecionados para quem tem personalidade, valoriza o estilo e não precisa chamar atenção para ser notado.</p>
-    <a class="btn" href="#colecao">EXPLORAR COLEÇÃO</a>
-  </div>
-
-  <section id="colecao">
-    <h2>Seleção Mahraj</h2>
-    <p class="sub">Uma primeira amostra do que vem por aí.</p>
-    <div class="products">
-      <article class="product">
-        <div class="visual">✦</div>
-        <h3>Essentials</h3>
-        <p>Acessórios masculinos</p>
-        <div class="price">Em breve</div>
-        <button onclick="add()">Conhecer coleção</button>
-      </article>
-      <article class="product">
-        <div class="visual">◈</div>
-        <h3>Select</h3>
-        <p>Produtos selecionados</p>
-        <div class="price">Em breve</div>
-        <button onclick="add()">Conhecer coleção</button>
-      </article>
-      <article class="product">
-        <div class="visual">◇</div>
-        <h3>Presentes</h3>
-        <p>Detalhes que marcam</p>
-        <div class="price">Em breve</div>
-        <button onclick="add()">Conhecer coleção</button>
-      </article>
-    </div>
-  </section>
-
-<section id="camiseta">   <div class="carbon-card">     <div class="launch">LANÇAMENTO MAHRAJ</div>     <img src="camiseta-mahraj-frente-costas.webp" alt="Camiseta preta MAHRAJ Sempre no Silêncio, frente e costas" style="width:100%;max-width:100%;height:auto;display:block;margin-top:18px;border-radius:12px;border:1px solid #b99a58">     <h2 style="margin-top:24px">Camiseta Sempre no Silêncio</h2>     <p style="color:#d5b36b;font-family:Georgia,serif;font-size:18px">Presença não se anuncia. Se percebe.</p>     <p>Camiseta preta com assinatura MAHRAJ e coroa dourada no peito. Nas costas, perto da gola, a frase que define a peça: SEMPRE NO SILÊNCIO.</p>     <p>Preto · P, M, G e GG · 100% algodão penteado fio 30.1 · Estampa dourada em DTF</p>     <div class="price" style="font-size:24px;color:#d5b36b">R$ 64,90</div>     <a href="https://wa.me/17981628835?text=Ol%C3%A1!%20Quero%20a%20Camiseta%20MAHRAJ%20Sempre%20no%20Sil%C3%AAncio%20(R%24%2064%2C90).%20Meu%20tamanho%20%C3%A9%3A%20" target="_blank" rel="noopener" style="display:block;max-width:420px;margin:18px auto 0;padding:16px 24px;background:linear-gradient(145deg,#d5b36b,#b99a58);color:#111111;font-weight:bold;letter-spacing:2px;text-decoration:none;border:1px solid #d5b36b;border-radius:6px;box-sizing:border-box;text-align:center">PEDIR PELO WHATSAPP</a><div style="margin-top:10px;font-size:13px;color:#999999">Shopee e Mercado Livre em breve.</div>   </div> </section>  <section id="carbon">
+<section class="hero">
+<div>
+<h1>MAHRAJ</h1>
+<p>O PODER ESTÁ NOS DETALHES</p>
+<a class="btn" href="#colecao">CONHECER A COLEÇÃO</a>
+</div>
+</section>
+<section class="carbon">
   <div class="carbon-card">
-    <div class="launch">PRÉ-LANÇAMENTO MAHRAJ</div>
-    <div class="carbon-visual">
-      CARBON POP-UP
-    </div>
-    <h2 style="margin-top:24px">
-      MAHRAJ Carbon Pop-up
-    </h2>
-    <p>
-      Design compacto. Presença marcante.
-      Uma nova maneira de carregar seus cartões
-      com praticidade e elegância.
-    </p>
-    <div class="launch">
-      EM PREPARAÇÃO — AGUARDE
-    </div>
+    <div class="carbon-visual">MAHRAJ CARBON</div>
+    <p class="launch">EM BREVE</p>
+    <p>Presença não se anuncia. Se percebe.</p>
   </div>
 </section>
-
-  <section class="about" id="sobre">
-    <h2>Mais que produtos.</h2>
-    <p>A Mahraj nasce com uma ideia: selecionar produtos que tenham identidade, qualidade e propósito. Cada detalhe importa.</p>
-    <p style="color:#d5b36b">MAHRAJ — O poder está nos detalhes.</p>
-  </section>
+<section id="colecao">
+<h2>Coleção MAHRAJ</h2>
+<p class="colecao-sub">O poder está nos detalhes. Presença não se anuncia. Se percebe.</p>
+<div class="colecao-grid">
+<article class="modelo-card"><img src="sempre-no-silencio.webp" alt="Camiseta Sempre no Silêncio"><div class="modelo-info"><h3>Camiseta Sempre no Silêncio</h3><p class="modelo-desc">Preta · P ao GG</p><p class="modelo-preco">R$ 64,90</p><a class="modelo-btn" href="https://wa.me/17981628835?text=Ol%C3%A1!%20Quero%20o%20modelo%20Camiseta%20Sempre%20no%20Sil%C3%AAncio%20(R%24%2064%2C90).%20Meu%20tamanho%20%C3%A9%3A%20" target="_blank" rel="noopener">PEDIR PELO WHATSAPP</a></div></article>
+<article class="modelo-card"><img src="leao-do-legado.webp" alt="Camiseta Leão do Legado"><div class="modelo-info"><h3>Camiseta Leão do Legado</h3><p class="modelo-desc">Branca · P ao GG</p><p class="modelo-preco">R$ 69,90</p><a class="modelo-btn" href="https://wa.me/17981628835?text=Ol%C3%A1!%20Quero%20o%20modelo%20Camiseta%20Le%C3%A3o%20do%20Legado%20(R%24%2069%2C90).%20Meu%20tamanho%20%C3%A9%3A%20" target="_blank" rel="noopener">PEDIR PELO WHATSAPP</a></div></article>
+<article class="modelo-card"><img src="disciplina.webp" alt="Camiseta Disciplina"><div class="modelo-info"><h3>Camiseta Disciplina</h3><p class="modelo-desc">Verde-escuro · P ao GG</p><p class="modelo-preco">R$ 64,90</p><a class="modelo-btn" href="https://wa.me/17981628835?text=Ol%C3%A1!%20Quero%20o%20modelo%20Camiseta%20Disciplina%20(R%24%2064%2C90).%20Meu%20tamanho%20%C3%A9%3A%20" target="_blank" rel="noopener">PEDIR PELO WHATSAPP</a></div></article>
+<article class="modelo-card"><img src="dry-fit-treino.webp" alt="Camiseta Dry Fit Treino"><div class="modelo-info"><h3>Camiseta Dry Fit Treino</h3><p class="modelo-desc">Preta · P ao XG</p><p class="modelo-preco">R$ 74,90</p><a class="modelo-btn" href="https://wa.me/17981628835?text=Ol%C3%A1!%20Quero%20o%20modelo%20Camiseta%20Dry%20Fit%20Treino%20(R%24%2074%2C90).%20Meu%20tamanho%20%C3%A9%3A%20" target="_blank" rel="noopener">PEDIR PELO WHATSAPP</a></div></article>
+<article class="modelo-card"><img src="polo-presenca.webp" alt="Polo Presença"><div class="modelo-info"><h3>Polo Presença</h3><p class="modelo-desc">Azul-marinho · P ao GG</p><p class="modelo-preco">R$ 89,90</p><a class="modelo-btn" href="https://wa.me/17981628835?text=Ol%C3%A1!%20Quero%20o%20modelo%20Polo%20Presen%C3%A7a%20(R%24%2089%2C90).%20Meu%20tamanho%20%C3%A9%3A%20" target="_blank" rel="noopener">PEDIR PELO WHATSAPP</a></div></article>
+<article class="modelo-card"><img src="short-disciplina.webp" alt="Short Disciplina"><div class="modelo-info"><h3>Short Disciplina</h3><p class="modelo-desc">Azul-marinho · P ao GG</p><p class="modelo-preco">R$ 59,90</p><a class="modelo-btn" href="https://wa.me/17981628835?text=Ol%C3%A1!%20Quero%20o%20modelo%20Short%20Disciplina%20(R%24%2059%2C90).%20Meu%20tamanho%20%C3%A9%3A%20" target="_blank" rel="noopener">PEDIR PELO WHATSAPP</a></div></article>
+<article class="modelo-card"><img src="moletom-presenca.webp" alt="Moletom Presença"><div class="modelo-info"><h3>Moletom Presença</h3><p class="modelo-desc">Cinza · P ao GG</p><p class="modelo-preco">R$ 149,90</p><a class="modelo-btn" href="https://wa.me/17981628835?text=Ol%C3%A1!%20Quero%20o%20modelo%20Moletom%20Presen%C3%A7a%20(R%24%20149%2C90).%20Meu%20tamanho%20%C3%A9%3A%20" target="_blank" rel="noopener">PEDIR PELO WHATSAPP</a></div></article>
+<article class="modelo-card"><img src="moletom-leao.webp" alt="Moletom Leão"><div class="modelo-info"><h3>Moletom Leão</h3><p class="modelo-desc">Preto · P ao GG</p><p class="modelo-preco">R$ 159,90</p><a class="modelo-btn" href="https://wa.me/17981628835?text=Ol%C3%A1!%20Quero%20o%20modelo%20Moletom%20Le%C3%A3o%20(R%24%20159%2C90).%20Meu%20tamanho%20%C3%A9%3A%20" target="_blank" rel="noopener">PEDIR PELO WHATSAPP</a></div></article>
+</div>
+<p class="colecao-nota">Shopee e Mercado Livre em breve.</p>
+</section>
+<section id="sobre">
+<h2>Sobre a MAHRAJ</h2>
+<p class="sub">A MAHRAJ nasceu para quem entende que presença não precisa ser anunciada. Cada detalhe comunica disciplina, elegância e identidade.</p>
+</section>
 </main>
-
 <footer>
-  MAHRAJ © 2026 — Todos os direitos reservados.<br><br>
-  Nossa loja está em fase de construção.
+<p>MAHRAJ © 2026 — O poder está nos detalhes.</p>
 </footer>
-
-<script>
-let count=0;
-function add(){
- count++;
- document.getElementById('cart').textContent='Interesse: '+count;
-}
-</script>
 </body>
 </html>

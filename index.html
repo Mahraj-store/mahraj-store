@@ -115,7 +115,7 @@ footer{text-align:center;padding:45px 20px;border-top:1px solid #332914;color:#a
 <script>
 /* GRADE FINAL APROVADA (15 produtos) Leões (incl. moletons com leão): capa nas costas, detalhe e frente logo dentro. Sem a foto errada do 02 (frente branca em produto preto) e sem a foto errada do 08 (costas com frase trocada): o 02 usa a frente preta e o 08 usa as costas brancas já corretas no site. Essentials: capa na frente, como antes. */
 (function(){
-var leoes=['Leão Dark Sempre no Silêncio','Leão Dark Disciplina, Sabedoria e Legado','Leão Dark Forjado no Silêncio','Leão Dark Disciplina','Moletom Preto Leão Dark Forjado no Silêncio','Leão White Ele Sempre Observa','Leão White Nascido Para Reinar','Leão White Sempre no Silêncio','Moletom Bege Leão Ele Sempre Observa'];
+var leoes=['Leão Dark Sempre no Silêncio','Leão Dark Disciplina Sabedoria Legado','Leão Dark Forjado no Silêncio','Leão Dark Disciplina','Moletom Preto Leão Dark Forjado no Silêncio','Leão White Ele Sempre Observa','Leão White Nascido Para Reinar','Leão White Sempre no Silêncio','Moletom Bege Leão Ele Sempre Observa'];
 function ehLeao(nome){return leoes.indexOf(nome.replace(' — ',' '))>-1;}
 var estilo=document.createElement('style');
 estilo.textContent='article:has(img[src*="leao-dark-sempre-3.webp"]) .modelo-info h3::after{content:"SEMPRE NO SILÊNCIO"}article:has(img[src*="leao-dark-disciplina-3.webp"]) .modelo-info h3::after{content:"ELE SEMPRE OBSERVA"}article:has(img[src*="leao-white-reinar-3.webp"]) .modelo-info h3::after{content:"NASCIDO PARA REINAR"}article:has(img[src*="moletom-leao-3.webp"]) .modelo-info h3::after{content:"FORJADO NO SILÊNCIO"}';
